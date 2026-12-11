@@ -1,0 +1,47 @@
+
+> test
+> node --test test/retire.test.js
+
+TAP version 13
+# (node:851) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: ngừng phòng và ba cách phá
+    # Subtest: Phá 1: gọi API trực tiếp
+    ok 1 - Phá 1: gọi API trực tiếp
+      ---
+      duration_ms: 56.463675
+      type: 'test'
+      ...
+    # Subtest: Phá 2: tải lại / khởi động lại server
+    ok 2 - Phá 2: tải lại / khởi động lại server
+      ---
+      duration_ms: 143.069553
+      type: 'test'
+      ...
+    # Subtest: Phá 3: đặt hoặc đổi giờ vào phòng đã ngừng
+    ok 3 - Phá 3: đặt hoặc đổi giờ vào phòng đã ngừng
+      ---
+      duration_ms: 9.32025
+      type: 'test'
+      ...
+    # Subtest: Thêm: SQL trực tiếp bị trigger chặn
+    ok 4 - Thêm: SQL trực tiếp bị trigger chặn
+      ---
+      duration_ms: 0.803849
+      type: 'test'
+      ...
+    1..4
+ok 1 - ngừng phòng và ba cách phá
+  ---
+  duration_ms: 410.517004
+  type: 'test'
+  ...
+1..1
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 466.318537
